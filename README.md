@@ -2,13 +2,8 @@
 A social media website that is all about space to efficiently view cool space images. Users can post images, leave comments on a specific image, leave a like on a specific image. Users can search for images using the titles of the images and using the uploaded date, or popular images (using likes).
 
 # Production Deployment
-https://neptunia-hae5hqa0gygrbtdx.canadacentral-01.azurewebsites.net/
-
-## Team
-- Nicholas Pouliezos
-- Vijay Patel
-- Yun Chen Qian
-- Vinson Chiu
+~~https://neptunia-hae5hqa0gygrbtdx.canadacentral-01.azurewebsites.net/~~
+https://neptunia.onrender.com/ <- use this for now
 
 ## Environment Variable Setup
  
@@ -89,3 +84,9 @@ It's quick and it's free. We are all familar using this deployment service.
 
 # Monitoring Service
 We chose UptimeRobot to monitor our deployment. It's a free option we are familiar with because we got a chance to play around with in one our Software Deployment Lab.
+
+## Team
+- Nicholas Pouliezos
+- Vijay Patel
+- Yun Chen Qian
+- Vinson Chiu
