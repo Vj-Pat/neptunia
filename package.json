@@ -1,0 +1,13 @@
+{
+	"devDependencies": {
+		"@biomejs/biome": "1.9.4",
+		"@types/mongoose": "^5.11.96"
+	},
+	"scripts": {
+		"install": "cd client && npm install && cd ../Server && npm install",
+		"lint": "biome lint --error-on-warnings ./",
+		"build": "cd client && npm run build && cd ../Server && npm run build",
+		"start": "node Server/dist/bin/www.js",
+		"seed": "cd Server && npm run seed"
+	}
+}

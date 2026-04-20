@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "extra": {
+      "eas": {
+        "projectId": "d91f9f56-d78d-402c-8cb7-f301ef8bdf33"
+      }
+    },
+    "android": {
+      "package": "com.anonymous.client"
+    }
+  }
+}
